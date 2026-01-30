@@ -1,0 +1,9 @@
+EDA FINDINGS – TASK 10
+
+1. The dataset contains student exam performance details including math, reading, and writing scores.
+2. The dataset has no significant missing values.
+3. Score distributions show mild skewness.
+4. Outliers were detected using the IQR method.
+5. Outliers were capped to prevent data loss.
+6. Strong positive correlation exists between reading and writing scores.
+7. Cleaned dataset was exported for future use.
